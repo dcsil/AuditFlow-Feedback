@@ -1,0 +1,92 @@
+name: Bug report
+description: Report something in AuditFlow that is not working as expected.
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve AuditFlow. Please search [existing issues](https://github.com/dcsil/AuditFlow-Feedback/issues) first.
+
+        **This is a public repository.** Do not include credentials, confidential audit documents, personal information or sensitive organizational data. Redact screenshots and logs before attaching them. To report a security vulnerability, follow [SECURITY.md](https://github.com/dcsil/AuditFlow-Feedback/blob/main/SECURITY.md) instead.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Bug summary
+      description: A short description of the problem and its impact.
+    validations:
+      required: true
+  - type: dropdown
+    id: feature
+    attributes:
+      label: Affected feature
+      description: Which part of AuditFlow is affected?
+      options:
+        - Sign-in and access
+        - Dashboard / navigation
+        - Tech assets
+        - Regulations and upload
+        - Audit engagements
+        - Evidence requests and artifacts
+        - Assessments / document reviews
+        - AI-assisted analysis runs
+        - Findings, review and approvals
+        - Reports and sharing
+        - Accounts and settings
+        - Beta website / documentation
+        - Other / not sure
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Numbered steps that let us reproduce the problem.
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See the problem
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: What happened instead? Include the approximate time and any error message shown.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and operating system
+      placeholder: e.g. Chrome 131 on Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or relevant logs
+      description: Drag and drop images here, or paste sanitized logs. Remove any private data first.
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Anything else that might help, such as your role (auditor, auditee, reviewer, administrator) or whether it happens every time.
+    validations:
+      required: false
+  - type: checkboxes
+    id: acknowledgement
+    attributes:
+      label: Confidentiality acknowledgement
+      options:
+        - label: I confirm this report does not include confidential audit documents, credentials, personal information, or sensitive organizational data.
+          required: true
