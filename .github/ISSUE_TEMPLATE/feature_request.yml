@@ -1,0 +1,60 @@
+name: Feature request
+description: Suggest an improvement or new capability for AuditFlow.
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion. Please search [existing issues](https://github.com/dcsil/AuditFlow-Feedback/issues) first.
+
+        **This is a public repository.** Do not include credentials, confidential audit documents, personal information or sensitive organizational data.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Feature summary
+      description: A short description of the feature you would like.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or limitation
+      description: What problem or limitation are you running into today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+      description: How do you think AuditFlow should work?
+    validations:
+      required: true
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Expected benefit
+      description: Who would benefit, and how?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternative solutions
+      description: Workarounds or other approaches you have considered.
+    validations:
+      required: false
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Anything else, such as your role or sanitized screenshots or mockups.
+    validations:
+      required: false
+  - type: checkboxes
+    id: acknowledgement
+    attributes:
+      label: Confidentiality acknowledgement
+      options:
+        - label: I confirm this request does not include confidential audit documents, credentials, personal information, or sensitive organizational data.
+          required: true
