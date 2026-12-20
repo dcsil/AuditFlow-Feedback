@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: AuditFlow beta website
+    url: https://auditflow-beta-fawn.vercel.app/
+    about: Product overview, guides and documentation for the AuditFlow beta.
+  - name: Report a security vulnerability
+    url: https://github.com/dcsil/AuditFlow-Feedback/blob/main/SECURITY.md
+    about: Do not open a public issue for vulnerabilities. Follow the private reporting steps in SECURITY.md.
